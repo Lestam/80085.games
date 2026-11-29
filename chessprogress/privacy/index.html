@@ -77,6 +77,8 @@
 <p>Online games run through <strong>Photon</strong>, a multiplayer network service of Exit Games, Inc. (servers in the EU region). To connect you, Photon processes your device’s <strong>IP address</strong> and a random identifier that Photon creates for the connection. During a game the App exchanges with the other player, through Photon, only what the game needs: a random room name; your moves, clock times and resigning; your chess rating; your achievement badges (shown over your avatar); the emoji reactions you send; your Meta user ID and display name (so your opponent’s App can load your avatar and show your name); and your avatar’s live movement (head, hands and lip movement while you talk). If your microphone is on, your voice is streamed live to your opponent through <strong>Photon Voice</strong> in the same way. Nothing of this is recorded or stored by the App, by us or (beyond relaying it during the game) by Photon. We do not run our own game servers and do not keep game data after the game ends.</p>
 <h3>4.2a Microphone</h3>
 <p>The App asks for microphone permission for two optional features. <strong>Voice moves:</strong> while you hold the talk button, speech recognition running entirely on your headset turns what you say into a chess move; the audio never leaves the headset and is discarded at once. <strong>Voice chat:</strong> in online games your voice is streamed live to your opponent only (section 4.2), with silence not sent; it is never recorded or stored. You can turn your microphone off for voice chat with the MIC button in the App’s settings, or deny or revoke the permission in your headset’s settings — the rest of the App works without it.</p>
+<h3>4.2b Playing on Lichess (optional)</h3>
+<p>You can also play people on <strong>Lichess.org</strong>, a free chess site run by the Lichess association (a French non-profit), if you have or create a Lichess account. When you choose PLAY ON LICHESS, the headset browser opens Lichess’s own sign-in page; you sign in there, on Lichess, and approve access for Chess Progress to play games for you. We never see your Lichess password. Lichess then gives the App an access token, which is stored only in the App’s storage on your headset and is used only to talk to Lichess directly from your headset: to read your Lichess username and rating, to look for an opponent, and to send and receive the moves of your games. Your games are played on Lichess under its <a href="https://lichess.org/terms-of-service">Terms of Service</a> and <a href="https://lichess.org/privacy">Privacy Policy</a>, and appear on your Lichess account like any other game. We do not receive your token, your Lichess games or your Lichess username on our side; our analytics only records that a Lichess game started and ended, with the result, the opponent’s rating and how you moved the pieces. To disconnect, sign out in the App or revoke “Chess Progress” in your Lichess account’s security settings.</p>
 <h3>4.3 Gameplay analytics (pseudonymous usage data)</h3>
 <p>To keep the game stable and see where players get stuck, the App sends gameplay statistics to our analytics provider, <strong>Amplitude, Inc.</strong> Each event carries:</p>
 <ul>
@@ -101,6 +103,7 @@
 <li><strong>Meta Platforms</strong> — distribution, payments and in-app purchases, entitlement, achievements, leaderboards, Meta Avatars, presence, deep links and invites; independent controller under Meta’s own terms.</li>
 <li><strong>Exit Games, Inc. (Photon, Photon Voice)</strong> — connecting players in online games and relaying their game data, avatar movement and voice chat; processor acting on our instructions.</li>
 <li><strong>Amplitude, Inc.</strong> — gameplay analytics; processor acting on our instructions.</li>
+<li><strong>Lichess.org (association Lichess, France)</strong> — only if you choose to play on Lichess: your Lichess sign-in and your games there; independent controller under its own terms. Your headset talks to Lichess directly.</li>
 </ul>
 <p>We do not sell personal data, and we do not share it with data brokers or advertising networks.</p>
 
@@ -115,7 +118,8 @@
 <li>Game data, avatar movement and voice relayed through Photon: only while it is relayed during the game; voice is never recorded.</li>
 <li>Analytics data: no longer than 24 months, then deleted or aggregated so that it no longer relates to an installation.</li>
 <li>Emails: as long as needed to handle your request, and up to 3 years for requests about your rights.</li>
-<li>Data on your headset: until you delete the App.</li>
+<li>Data on your headset (including a Lichess access token, if you signed in): until you sign out or delete the App.</li>
+<li>Games you play on Lichess: kept by Lichess under its own policy.</li>
 </ul>
 
 <h2>10. Your rights and choices</h2>
