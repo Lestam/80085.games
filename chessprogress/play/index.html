@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#1c2130">
+<title>Chess Progress</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-screen="loading">
+  <main id="stage"><div id="board"></div></main>
+  <aside id="panel">
+    <header id="bar">
+      <button id="back" class="tool" type="button" aria-label="Back" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></button>
+      <div id="brand"><img id="logo" src="assets/icon.png" alt=""><span id="wordmark">Chess Progress</span><span id="page"></span></div>
+      <div id="tools">
+        <button id="account" class="tool" type="button" aria-label="Profile" hidden></button>
+        <button id="mute" class="tool" type="button" aria-label="Sound"></button>
+        <button id="lang" class="tool" type="button" aria-label="Language"></button>
+      </div>
+    </header>
+    <section id="teacher" aria-live="polite">
+      <div id="face" aria-hidden="true"><img id="face-still" src="assets/teacher.png" alt=""><img id="face-talk" src="assets/teacher-talk.png" alt=""></div>
+      <div id="say">
+        <h1 id="title"></h1>
+        <p id="text"></p>
+      </div>
+    </section>
+    <div id="meta"></div>
+    <section id="body"></section>
+    <nav id="buttons"></nav>
+  </aside>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

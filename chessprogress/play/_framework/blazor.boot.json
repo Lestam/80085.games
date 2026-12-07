@@ -1,0 +1,28 @@
+{
+  "mainAssemblyName": "ChessWeb",
+  "resources": {
+    "hash": "sha256-+QIBo8F+KHQ0E2bl3Z/uk0GoOdobquto5NnhO/qKhTA=",
+    "jsModuleNative": {
+      "dotnet.native.8.0.25.r1936zb3az.js": "sha256-A16ka545FHaB+QXjyJ4exXh7XpBAAIFnX8YkC4xAng8="
+    },
+    "jsModuleRuntime": {
+      "dotnet.runtime.8.0.25.49jft2qn97.js": "sha256-sRdYoaUiZmrqOtPGSBpgxZxxSQsILEw5kzx7dL4zlfw="
+    },
+    "wasmNative": {
+      "dotnet.native.wasm": "sha256-s6EBTPv470xCV3v7vg6YPKgsWog8JDbzEWXbT6KucuQ="
+    },
+    "assembly": {
+      "ChessWeb.wasm": "sha256-HUCTlvQ93tJrjE7Co1ZmCQC76SbiUQKJ+QT7mJ7H5gQ=",
+      "System.Collections.wasm": "sha256-ZgPTSbCBThep8lJ8afREy/SohYi4JNC3GyURMtbIPcA=",
+      "System.Private.CoreLib.wasm": "sha256-eonwKajgLtpj1OQRa1RgCJkewijA9kirsUKhVlFGBlQ=",
+      "System.Runtime.InteropServices.JavaScript.wasm": "sha256-Y0n6yNdNL3ga/cPcWlbbQJWg7vwQz4QIbX7CdH0728o="
+    }
+  },
+  "cacheBootResources": true,
+  "debugLevel": 0,
+  "linkerEnabled": true,
+  "globalizationMode": "invariant",
+  "extensions": {
+    "blazor": {}
+  }
+}
