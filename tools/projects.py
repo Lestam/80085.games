@@ -37,7 +37,7 @@ APP_STORE_WS = "https://apps.apple.com/app/wrist-survivor/id6813660787"
 APP_STORE_DICE = "https://apps.apple.com/app/dice-roller-d20-tarot/id6829247614"
 
 # hover particles on the homepage card
-FX = {'dead-fools-club': '💥 🔫 💀', 'wet-bottom': '🚢 💣 🌊', 'valxr': '👻 ⚔️ ✨', 'trrrack': '🏁 🚀 💨', 'touch-to-match': '💎 🍬 🍭', 'astrowitch': '🔮 ⭐ 🌙', 'dead-fools-club-manager': '💰 🪖 💥', 'tank-mania': '💥 🧱 🏁', 'wrist-survivors': '🔥 😈 💀', 'diceroller': '🎲 🪙 🃏', 'braid-rescue': '👑 🪙 🐍', 'gogogo': '⚫ ⚪', 'spanish-with-maria': '💬 🇪🇸 ❤️', 'english-with-maria': '💬 🇬🇧 ☕', 'diobooks': '📖 🏰 🎧', 'dead-fools-club-headshot': '🎯 💀 💥'}
+FX = {'dead-fools-club': '💥 🔫 💀', 'wet-bottom': '🚢 💣 🌊', 'valxr': '👻 ⚔️ ✨', 'trrrack': '🏁 🚀 💨', 'touch-to-match': '💎 🍬 🍭', 'astrowitch': '🔮 ⭐ 🌙', 'dead-fools-club-manager': '💰 🪖 💥', 'tank-mania': '💥 🧱 🏁', 'wrist-survivors': '🔥 😈 💀', 'diceroller': '🎲 🪙 🃏', 'braid-rescue': '👑 🪙 🐍', 'gogogo': '⚫ ⚪', 'chessprogress': '♟️ ♞ 👑', 'spanish-with-maria': '💬 🇪🇸 ❤️', 'english-with-maria': '💬 🇬🇧 ☕', 'diobooks': '📖 🏰 🎧', 'dead-fools-club-headshot': '🎯 💀 💥'}
 
 # platform key -> label; links: platform -> store url (only live, verified)
 PROJECTS = [
@@ -66,6 +66,41 @@ PROJECTS = [
          image="touch-to-match.jpg", platforms=["Quest"],
          links={"Quest": meta_url("3968429779890345")},
          about=meta_about("touch-to-match"), details=meta_details("touch-to-match")),
+    dict(slug="chessprogress", id="chess-progress", name="Chess Progress",
+         short="Learn chess from a patient teacher: lessons, 900 puzzles, bots and online games, in VR and in your browser.",
+         image="chess-progress.jpg", platforms=["Quest", "Web"],
+         links={"Quest": meta_url("1875444067098330"), "Web": "https://80085.games/chessprogress/play/"},
+         store={"Web": "Play in your browser"},
+         about="""Always wanted to play chess, but never had someone patient to teach you? Your teacher is waiting at the table.
+
+LEARN STEP BY STEP
+Your teacher shows every idea on a real board in front of you, then hands you the pieces to try it yourself, and only then names the rule. One clear idea at a time, across fifteen chapters: from how the rook moves to checkmate, forks, pins, the opening, pawn and rook endings, combinations and a plan for the middlegame. The course follows the proven order of the classic chess textbooks.
+
+PLAY WITH YOUR HANDS
+Pick up a piece with your fingers and set it down on its square, or just touch the piece and then the square. Touch controllers work too.
+
+PUZZLES FROM REAL GAMES
+900 puzzles from real games: mate in one, a free piece, forks, pins, skewers, discovered attacks, back-rank mates, mate in two.
+
+PLAY THE BOT, THEN SEE YOUR MISTAKES
+Three strengths, from gentle to strong. After the game, the review shows your biggest mistakes and the better move.
+
+PLAY ONLINE
+Find an opponent or invite a friend.
+
+MIXED REALITY
+Put the board and your teacher on your real table.
+
+FREE TO START
+The first chapter (all the pieces, taking, the pawn game, setting up the board), the bot, the puzzles and online play are free. Later chapters can be unlocked one by one, or all at once with the full course.
+
+IN YOUR BROWSER
+No headset nearby? Play the web version on a computer or a phone: the same teacher, the bot, puzzles and online games, free and with nothing to install. Sign in with Google to keep your progress on every device.""",
+         details=[("Genres", "Tabletop, Education, Strategy"), ("Play", "Sitting, Standing"), ("Input", "Controllers, Hands"),
+                  ("Languages", "English, Russian"), ("Comfort", "Comfortable"),
+                  ("Headsets", "Meta Quest 3S, Meta Quest 3, Meta Quest Pro, Meta Quest 2"),
+                  ("Released", "1 December 2026"), ("Price", "Free, with optional add-ons"),
+                  ("Web", "Desktop and mobile browsers")]),
     dict(slug="astrowitch", id="astrowitch", name="AstroWitch",
          short="Lupita, a sly fortune teller, reads your stars, tarot and the I Ching by voice. 18+.",
          image="astrowitch.jpg", platforms=["Quest"],

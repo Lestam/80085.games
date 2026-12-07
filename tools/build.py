@@ -194,7 +194,7 @@ def page(p):
     for pl in p["platforms"]:
         url = p["links"].get(pl)
         if url:
-            btns.append(f'<a class="store" href="{e(url)}" target="_blank" rel="noopener">{LABELS[pl]} ↗<small>{STORE[pl]}</small></a>')
+            btns.append(f'<a class="store" href="{e(url)}" target="_blank" rel="noopener">{LABELS[pl]} ↗<small>{p.get("store", {}).get(pl, STORE[pl])}</small></a>')
         else:
             btns.append(f'<span class="store soon">{LABELS[pl]}<small>Coming soon</small></span>')
     for pl in p["soon"]:

@@ -18,11 +18,13 @@ SHOTS = {
     "astrowitch": [f"{P}/AstroWitch/AstroWitch Vault/08 Store/assets/screenshot_*.png"],
     "diceroller": [f"{P}/DiceRoller/store/screenshots/iphone-69/*.png", f"{P}/DiceRoller/store/screenshots/watch-ultra/*.png"],
     "gogogo": [f"{P}/Publishing/games/gogogo/store/pdp/screenshots/*.png"],
+    "chessprogress": [f"{P}/Publishing/games/chess-progress/store/pdp/screenshots/*.png"],
     "spanish-with-maria": [f"{P}/Uchilka/Uchilka-Development/store/screenshots/*.png"],
     "english-with-maria": [f"{P}/Uchilka/Uchilka-Development/store/screenshots_en/*.png"],
     "dead-fools-club-headshot": [f"{P}/Publishing/games/duel-royale/store/shots/*.png"],
 }
 VIDEOS = {
+    "chessprogress": f"{P}/Publishing/games/chess-progress/store/trailer/chessprogress-trailer-v2-store.mp4",
     "dead-fools-club": f"{P}/IronBase/store/trailer/DeadFoolsClub_trailer_B_outdoor.mp4",
     "wet-bottom": f"{P}/Publishing/games/wet-bottom/store/trailer/wetbottom-trailer-v4-2026-10-31.mp4",
     "trrrack": f"{P}/TRRRack/TRRRack Vault/90 Assets/store/trailer/trailer-v5-2026-10-17.mp4",
