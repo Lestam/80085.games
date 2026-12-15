@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chess Progress: an invitation to play</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Play chess with me in Chess Progress">
+<meta property="og:description" content="Tap to sit down at my table.">
+<meta property="og:image" content="https://80085.games/chessprogress/play/assets/icon.png">
+<link rel="icon" type="image/png" href="../play/assets/icon.png">
+<style>
+body{font:18px/1.5 system-ui,sans-serif;background:#1c2130;color:#f4f0ff;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0;text-align:center}
+main{max-width:26em;padding:24px}
+img{width:96px;height:96px;border-radius:22px}
+h1{font-size:26px;margin:16px 0 4px}
+.code{font:700 44px/1.2 ui-rounded,system-ui,sans-serif;letter-spacing:.06em;background:#ffe9a8;color:#2a2440;border-radius:18px;padding:10px 22px;display:inline-block;margin:14px 0}
+a.go{display:inline-block;background:#ff8f8f;color:#2a2440;font-weight:700;text-decoration:none;border-radius:18px;padding:14px 26px;margin:8px 0}
+p{margin:10px 0}small{opacity:.75}
+</style>
+</head>
+<body>
+<main>
+<img src="../play/assets/icon.png" alt="">
+<h1>You are invited to a game of chess</h1>
+<div id="with" hidden>
+<p>The table's code:</p>
+<div class="code" id="code"></div>
+<p><a class="go" id="go" href="#">Open in Chess Progress</a></p>
+<p><small>Or open Chess Progress on your iPhone, choose Play online → With a friend, and enter the code.</small></p>
+</div>
+<p id="without" hidden>This invitation has no table code. Ask your friend to send it again.</p>
+</main>
+<script>
+// the code travels in the link: /chessprogress/join/?c=123456
+var c = (new URLSearchParams(location.search).get("c") || "").replace(/\D/g, "");
+if (c.length === 6) {
+  document.getElementById("code").textContent = c.slice(0, 3) + " " + c.slice(3);
+  document.getElementById("go").href = "chessprogress://join/" + c;
+  document.getElementById("with").hidden = false;
+} else document.getElementById("without").hidden = false;
+</script>
+</body>
+</html>

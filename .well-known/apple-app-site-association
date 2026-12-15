@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["VCC4698H9F.com.games80085.chessprogress.vision"],
+        "components": [
+          { "/": "/chessprogress/join/*", "comment": "An invitation to a friend's table in Chess Progress" },
+          { "/": "/chessprogress/join", "comment": "An invitation to a friend's table in Chess Progress" }
+        ]
+      }
+    ]
+  }
+}
