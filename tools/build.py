@@ -13,8 +13,8 @@ from projects import PROJECTS, ROOT  # noqa: E402
 
 EMAIL_B64 = "bW9jLmxpYW1nQGxzdG1udg=="  # reversed + base64; assembled by JS on click only
 MAIL_JS = '<script>document.addEventListener("click",function(e){var a=e.target.closest("a[data-m]");if(!a||a.dataset.open)return;var m=atob(a.dataset.m).split("").reverse().join("");a.href="mailto:"+m+(a.dataset.s?"?subject="+a.dataset.s:"");if(a.dataset.show)a.textContent=m;a.dataset.open=1})</script>'
-LABELS = {"Quest": "Meta Quest", "iPhone": "iPhone", "Watch": "Apple Watch", "Web": "Web"}
-STORE = {"Quest": "Meta Horizon Store", "iPhone": "App Store", "Watch": "App Store", "Web": "Playgama"}
+LABELS = {"Quest": "Meta Quest", "Vision Pro": "Apple Vision Pro", "iPhone": "iPhone", "Watch": "Apple Watch", "Web": "Web"}
+STORE = {"Quest": "Meta Horizon Store", "Vision Pro": "App Store", "iPhone": "App Store", "Watch": "App Store", "Web": "Playgama"}
 LEGAL = [("privacy", "Privacy Policy"), ("terms", "Terms of Use"), ("safety", "AI and Safety")]
 
 e = html.escape
@@ -194,11 +194,11 @@ def page(p):
     for pl in p["platforms"]:
         url = p["links"].get(pl)
         if url:
-            btns.append(f'<a class="store" href="{e(url)}" target="_blank" rel="noopener">{LABELS[pl]} ↗<small>{p.get("store", {}).get(pl, STORE[pl])}</small></a>')
+            btns.append(f'<a class="store" href="{e(url)}" target="_blank" rel="noopener">{p.get("labels", {}).get(pl, LABELS[pl])} ↗<small>{p.get("store", {}).get(pl, STORE[pl])}</small></a>')
         else:
-            btns.append(f'<span class="store soon">{LABELS[pl]}<small>Coming soon</small></span>')
+            btns.append(f'<span class="store soon">{p.get("labels", {}).get(pl, LABELS[pl])}<small>Coming soon</small></span>')
     for pl in p["soon"]:
-        btns.append(f'<span class="store soon">{LABELS[pl]}<small>Coming soon</small></span>')
+        btns.append(f'<span class="store soon">{p.get("labels", {}).get(pl, LABELS[pl])}<small>Coming soon</small></span>')
     details = "".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in p.get("details", []))
     legal = [f'<a href="{d}/">{n}</a>' for d, n in LEGAL if os.path.isdir(os.path.join(ROOT, slug, d))]
     subject = e(p["name"]) + "%20%E2%80%94%20Support"

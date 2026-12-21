@@ -68,8 +68,10 @@ PROJECTS = [
          about=meta_about("touch-to-match"), details=meta_details("touch-to-match")),
     dict(slug="chessprogress", id="chess-progress", name="Chess Progress",
          short="Learn chess from a patient teacher: lessons, 900 puzzles, bots and online games, in VR and in your browser.",
-         image="chess-progress.jpg", platforms=["Quest", "Web"],
-         links={"Quest": meta_url("1875444067098330"), "Web": "https://80085.games/chessprogress/play/"},
+         image="chess-progress.jpg", platforms=["Quest", "Vision Pro", "Web"], soon=["iPhone"],
+         labels={"iPhone": "iPhone and iPad"},
+         links={"Quest": meta_url("1875444067098330"), "Vision Pro": "https://apps.apple.com/app/id6844270199",
+                "Web": "https://80085.games/chessprogress/play/"},
          store={"Web": "Play in your browser"},
          about="""Always wanted to play chess, but never had someone patient to teach you? Your teacher is waiting at the table.
 
@@ -95,11 +97,15 @@ FREE TO START
 The first chapter (all the pieces, taking, the pawn game, setting up the board), the bot, the puzzles and online play are free. Later chapters can be unlocked one by one, or all at once with the full course.
 
 IN YOUR BROWSER
-No headset nearby? Play the web version on a computer or a phone: the same teacher, the bot, puzzles and online games, free and with nothing to install. Sign in with Google to keep your progress on every device.""",
+No headset nearby? Play the web version on a computer or a phone: the same teacher, the bot, puzzles and online games, free and with nothing to install. Sign in with Google to keep your progress on every device.
+
+ON APPLE DEVICES
+The same teacher is on Apple Vision Pro, and soon on iPhone and iPad. Link your iPhone to your headset with a short code, and your progress and add-ons follow you from one to the other.""",
          details=[("Genres", "Tabletop, Education, Strategy"), ("Play", "Sitting, Standing"), ("Input", "Controllers, Hands"),
                   ("Languages", "English, Russian"), ("Comfort", "Comfortable"),
                   ("Headsets", "Meta Quest 3S, Meta Quest 3, Meta Quest Pro, Meta Quest 2"),
                   ("Released", "1 December 2026"), ("Price", "Free, with optional add-ons"),
+                  ("Apple", "Apple Vision Pro; iPhone and iPad coming soon"),
                   ("Web", "Desktop and mobile browsers")]),
     dict(slug="astrowitch", id="astrowitch", name="AstroWitch",
          short="Lupita, a sly fortune teller, reads your stars, tarot and the I Ching by voice. 18+.",
