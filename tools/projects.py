@@ -67,10 +67,10 @@ PROJECTS = [
          links={"Quest": meta_url("3968429779890345")},
          about=meta_about("touch-to-match"), details=meta_details("touch-to-match")),
     dict(slug="chessprogress", id="chess-progress", name="Chess Progress",
-         short="Learn chess from a patient teacher: lessons, 900 puzzles, bots and online games, in VR and in your browser.",
-         image="chess-progress.jpg", platforms=["Quest", "Vision Pro", "Web"], soon=["iPhone"],
+         short="Learn chess from a patient teacher: lessons, 900 puzzles, bots and online games, in VR, on your iPhone and iPad and in your browser.",
+         image="chess-progress.jpg", platforms=["Quest", "Vision Pro", "iPhone", "Web"],
          labels={"iPhone": "iPhone and iPad"},
-         links={"Quest": meta_url("1875444067098330"), "Vision Pro": "https://apps.apple.com/app/id6844270199",
+         links={"Quest": meta_url("1875444067098330"), "Vision Pro": "https://apps.apple.com/app/id6844270199", "iPhone": "https://apps.apple.com/app/id6844270199",
                 "Web": "https://80085.games/chessprogress/play/"},
          store={"Web": "Play in your browser"},
          about="""Always wanted to play chess, but never had someone patient to teach you? Your teacher is waiting at the table.
