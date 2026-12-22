@@ -431,3 +431,8 @@ body::before { display: none; }
 #app[data-screen="account"] #wordmark, #app[data-screen="online"] #wordmark { display: none; }
 
 .note.link { text-align: center; color: #bcd6ff; text-decoration: underline; }
+
+/* the profile: a link code typed from the other device */
+.linkrow { display: flex; gap: 10px; align-items: stretch; margin: 6px 0 10px; }
+.linkrow .code { flex: 1; min-width: 0; font: inherit; font-size: 22px; letter-spacing: 6px; text-transform: uppercase; text-align: center; padding: 10px 12px; border-radius: 14px; border: 2px solid rgba(0,0,0,.18); background: #fff; color: #222; }
+.linkrow .btn { flex: 0 0 auto; }
